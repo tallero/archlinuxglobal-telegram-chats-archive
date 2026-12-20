@@ -27,13 +27,15 @@
 SHELL ?= bash
 _VERSION ?= 0.0.0
 _PROJECT=dogeos
+_GROUP_CHAT_NAME=archlinuxglobal
+_GITHUB_PROJECT_NAME=$(_GROUP_CHAT_NAME)-telegram-chats-archive
 _DATA_TYPE ?= telegram.chats.archive
 _GHPAGES_CUSTOM_DOMAIN ?= true
 _DOMAIN_ROOT ?= humaninstrumentalityproject.org
 _DOMAIN ?= $(_PROJECT).$(_DATA_TYPE).$(_DOMAIN_ROOT)
 _DATA_DOMAIN ?= $(_PROJECT).data.$(_DOMAIN_ROOT)
 _GITHUB_NS ?= themartiancompany
-_GHPAGES_HTTP_URL ?= https://$(_GITHUB_NS).github.io/$(_PROJECT)-$(_DATA_TYPE)
+_GHPAGES_HTTP_URL ?= https://$(_GITHUB_NS).github.io/$(_GITHUB_PROJECT_NAME)
 _GHPAGES_DATA_HTTP_URL ?= https://$(_GITHUB_NS).github.io/$(_PROJECT)-data
 _HTTP_URL ?= https://$(_DOMAIN)
 _DATA_HTTP_URL ?= https://$(_DATA_DOMAIN)
@@ -241,7 +243,7 @@ build-gh-pages:
 	      "gh-pages" || \
 	git \
 	  clone \
-	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" \
+	    "https://github.com/$(_GITHUB_NS)/$(_GITHUB_PROJECT_NAME)" \
 	    --branch \
 	      "gh-pages" \
 	    "build" || \
@@ -252,7 +254,7 @@ build-gh-pages:
 	  remote \
 	    add \
 	      "origin" \
-	      "github:$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" || \
+	      "github:$(_GITHUB_NS)/$(_GITHUB_PROJECT_NAME)" || \
 	true; \
 	git \
 	  -C \
