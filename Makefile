@@ -43,6 +43,9 @@ DOC_DIR=$(DESTDIR)$(PREFIX)/share/doc/$(_PROJECT)
 DATA_DIR=$(DESTDIR)$(PREFIX)/share/$(_PROJECT)
 MAN_DIR?=$(DESTDIR)$(PREFIX)/share/man
 
+ARCHIVES=\
+  2024-06-2026-12
+
 DOCS_MD_FILES=\
   $(wildcard \
       *.md)
@@ -91,6 +94,7 @@ build-doc:
 	cp \
 	  -r \
 	  "COPYING" \
+	  $(ARCHIVES) \
 	  $(DOCS_MD_FILES) \
 	  $(DOCS_RST_FILES) \
 	  *".html" \
@@ -257,6 +261,7 @@ build-gh-pages:
 	  "build"; \
 	git \
 	  add \
+	    $(ARCHIVES) \
 	    *".html" \
 	    "COPYING"; \
 	git \
@@ -264,7 +269,7 @@ build-gh-pages:
 	    -a \
 	    -S \
 	    -m \
-	    "Build HTML documentation." || \
+	    "Build HTML archive pages." || \
 	true
 
 install-doc:
