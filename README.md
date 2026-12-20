@@ -92,5 +92,14 @@ A mirror of this web page is on its
 [Github Pages](
   https://themartiancompany.github.io/archlinuxglobal-telegram-chats-archive).
 
+## License
+
+The copyright of the messages belongs to their authors and
+it's processed by The Martian Company only for the purposes
+of producing these archives.
+
+If you have concerns over the archives data open an issue about
+it on the Github mirror.
+
 ## [Project's homepage](
      https://dogeos.humaninstrumentalityproject.org)
