@@ -180,6 +180,8 @@ build-doc-md-pandoc:
 	      "$${PWD}/$${_file%.md}.tags.html" \
 	    -H \
 	      "dark-mode.html" \
+	    -H \
+	      "favicon.html" \
 	    -V \
 	      title:"" \
 	    -o \
@@ -222,6 +224,8 @@ build-doc-rst-pandoc:
 	      "$${PWD}/$${_file%.rst}.tags.html" \
 	    -H \
 	      "dark-mode.html" \
+	    -H \
+	      "favicon.html" \
 	    -o \
 	      "$${PWD}/$${_file%.rst}.html"; \
 	done
